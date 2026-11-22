@@ -6,60 +6,60 @@
     "location": "Berlin"
   },
   "week": {
-    "start": "2026-11-16",
-    "end": "2026-11-22",
-    "title": "Równoważenie obciążenia · Pafawag",
-    "note": "4 biegi (~34–36 km), jeden akcent: 6×30 s podbiegi Pafawag. Rotacja akcentów: 16–22.11 Pafawag, 23–29.11 próg 3×6 min, 30.11–06.12 Pafawag 6–8×30 s, 07–13.12 próg 3×7 min, 14–20.12 Pafawag, 21–27.12 lżej. Garmin: obciążenie krótkoterminowe 898 optymalne, ale wysoki aerobowy ponad cel; większość wysiłku bardzo spokojnie. Poniedziałkowy rower rekreacyjny odwołany — pełny odpoczynek. Ewentualny rower do pracy w pozostałe dni liczy się do obciążenia. Piątek 20.11 zamieniony z sobotą 21.11 z powodu zmęczenia: piątek odpoczynek, sobota 5–6 km easy opcjonalnie."
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "title": "Przesunięty long run · tydzień progowy",
+    "note": "Po opuszczonym piątkowym, sobotnim i niedzielnym bieganiu (zmęczenie oraz prace fizyczne przy samochodzie) spokojny long run przeniesiony na poniedziałek, tylko przy dobrej regeneracji. W tygodniu 4 biegi, ok. 32–36 km, jeden akcent progowy zamiast Pafawagu. Rotacja: 16–22.11 Pafawag, 23–29.11 próg, 30.11–06.12 Pafawag. Nie nadrabiać opuszczonych kilometrów. Rower do pracy wliczać do obciążenia; przy zmęczeniu skracać lub pomijać jednostki."
   },
   "days": [
     {
-      "d": "2026-11-16",
-      "title": "Odpoczynek — bez roweru",
-      "meta": "Wolny poniedziałek · regeneracja",
-      "tag": "Rest",
-      "details": "Planowana jazda rowerem z żoną odwołana. Dziś bez treningu; opcjonalnie lekki spacer i 10–15 min mobilizacji. Nie trzeba nadrabiać jazdy w kolejnych dniach. Wtorkowe 7 km easy bez zmian."
-    },
-    {
-      "d": "2026-11-17",
-      "title": "Bieg easy",
-      "meta": "II zmiana · 7 km · orientacyjnie 6:00–6:25/km",
-      "tag": "Easy",
-      "details": "Rano przed pracą (prawdopodobnie dojazd autem). 5 min marszu, następnie 7 km spokojnie w tempie rozmowy. Priorytet: niska intensywność i swobodny oddech; zwolnij, jeśli tętno rośnie. 5 min marszu na koniec. Jeśli poniedziałkowy rower zmęczył nogi, skróć do 5–6 km."
-    },
-    {
-      "d": "2026-11-18",
-      "title": "Odpoczynek i mobilność",
-      "meta": "II zmiana · bez biegania",
-      "tag": "Rest",
-      "details": "10–15 min lekkiej mobilizacji bioder, kostek i łydek. Opcjonalnie spacer. Rower do pracy, jeśli wystąpi, traktuj jako dodatkowe obciążenie."
-    },
-    {
-      "d": "2026-11-19",
-      "title": "Pafawag — 6×30 s pod górę",
-      "meta": "II zmiana · około 6–7 km · jeden akcent tygodnia",
-      "tag": "Hills",
-      "details": "Rano przed pracą, tylko jeśli kolano i łydki bez dolegliwości. 2 km spokojnej rozgrzewki + mobilizacja, 6 pełnych podbiegów Pafawag po około 30 s (RPE 8/10, technicznie, nie sprint). Powrót marszem lub bardzo wolnym truchtem, pełne uspokojenie oddechu. 2 km schłodzenia. Jeśli regeneracja słaba, zamiast podbiegów 6 km easy. Podbiegi ZASTĘPUJĄ próg; w kolejnym tygodniu próg 3×6 min."
-    },
-    {
-      "d": "2026-11-20",
-      "title": "Odpoczynek — zmęczenie",
-      "meta": "II zmiana · bez biegania",
-      "tag": "Rest",
-      "details": "Brak sił na bieganie po czwartkowym Pafawagu: pełny odpoczynek. Opcjonalnie spacer lub lekka mobilność. Nie nadrabiaj kilometrów na siłę."
-    },
-    {
-      "d": "2026-11-21",
-      "title": "Bieg regeneracyjny (przeniesiony z piątku)",
-      "meta": "II zmiana · 5–6 km · orientacyjnie 6:10–6:35/km",
-      "tag": "Easy",
-      "details": "Przeniesiony piątkowy bieg. Tylko przy dobrej regeneracji: 5–6 km bardzo spokojnie, bez akcentów. Jeśli nadal brak sił, pomiń. Przed niedzielnym wybieganiem nie przyspieszaj."
-    },
-    {
-      "d": "2026-11-22",
-      "title": "Długie wybieganie easy",
-      "meta": "14–15 km · orientacyjnie 6:00–6:25/km",
+      "d": "2026-11-23",
+      "title": "Przesunięty long run — spokojnie",
+      "meta": "12–14 km · orientacyjnie 6:00–6:25/km",
       "tag": "Long",
-      "details": "Całość w swobodnym tempie rozmowy, bez szybkiego finiszu. Jeśli tętno rośnie, zwolnij nawet do 6:30–6:45/km. Wybierz 12–14 km, jeśli tydzień z rowerem był obciążający lub regeneracja niepełna. 5 min marszu po biegu."
+      "details": "Przeniesione z niedzieli wybieganie. Tylko jeśli po sobotnim dźwiganiu nie ma bólu pleców, przeciążenia mięśni ani wyraźnego zmęczenia. 5–10 min łagodnej rozgrzewki, potem 12–14 km w tempie rozmowy, bez szybkiej końcówki; zwolnij w razie wzrostu tętna. Jeśli nogi ciężkie po 3–4 km, skróć do 6–8 km. Jeśli rano nadal wyczerpanie — odpoczynek. Nie traktuj biegu jako nadrabiania kilometrów."
+    },
+    {
+      "d": "2026-11-24",
+      "title": "Regeneracja po long run",
+      "meta": "Bez biegania",
+      "tag": "Rest",
+      "details": "Dzień odpoczynku, opcjonalnie 10–15 min mobilności lub spokojny spacer. Rower do pracy, jeśli będzie, tylko spokojnie i z uwzględnieniem obciążenia."
+    },
+    {
+      "d": "2026-11-25",
+      "title": "Odpoczynek / mobilność",
+      "meta": "Bez biegania · 10–15 min opcjonalnie",
+      "tag": "Rest",
+      "details": "Regeneracja przed czwartkowym progiem. Lekka mobilność kostek, bioder, łydek; bez mocnego treningu nóg."
+    },
+    {
+      "d": "2026-11-26",
+      "title": "Trening progowy — 3×6 min",
+      "meta": "Około 7–8 km · odcinki 5:00–5:10/km",
+      "tag": "Tempo",
+      "details": "2 km spokojnej rozgrzewki, 3×6 min kontrolowanego biegu około 5:00–5:10/km (odczucie mocno, lecz bez ścigania), pomiędzy 3 min truchtu, następnie 1,5–2 km schłodzenia. Jeden akcent tygodnia, ZAMIAST Pafawagu. Jeśli regeneracja słaba lub tętno nietypowo wysokie, zamień na 6–7 km easy albo odpocznij."
+    },
+    {
+      "d": "2026-11-27",
+      "title": "Odpoczynek",
+      "meta": "Bez biegania",
+      "tag": "Rest",
+      "details": "Regeneracja po progu, spacer lub delikatna mobilność. Bez dokładania intensywności."
+    },
+    {
+      "d": "2026-11-28",
+      "title": "Bieg easy",
+      "meta": "6 km · orientacyjnie 6:05–6:30/km",
+      "tag": "Easy",
+      "details": "Bieg w tempie rozmowy, bez przebieżek i przyspieszania. Przy ciężkich nogach lub mocnych dojazdach rowerem skróć albo pomiń."
+    },
+    {
+      "d": "2026-11-29",
+      "title": "Spokojny bieg tlenowy",
+      "meta": "7–8 km · orientacyjnie 6:00–6:25/km",
+      "tag": "Easy",
+      "details": "Całość spokojnie, bez drugiego długiego wybiegania w tym tygodniu, ponieważ long run był w poniedziałek. Jeśli sobotni bieg lub rower mocno zmęczyły nogi, wybierz 5–6 km albo odpocznij. W kolejnym tygodniu wracamy do Pafawagu, jeśli regeneracja pozwoli."
     }
   ]
 }

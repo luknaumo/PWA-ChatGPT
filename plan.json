@@ -6,60 +6,60 @@
     "location": "Berlin"
   },
   "week": {
-    "start": "2026-11-23",
-    "end": "2026-11-29",
-    "title": "Przesunięty long run · tydzień progowy",
-    "note": "Po opuszczonym piątkowym, sobotnim i niedzielnym bieganiu (zmęczenie oraz prace fizyczne przy samochodzie) spokojny long run przeniesiony na poniedziałek, tylko przy dobrej regeneracji. W tygodniu 4 biegi, ok. 32–36 km, jeden akcent progowy zamiast Pafawagu. Rotacja: 16–22.11 Pafawag, 23–29.11 próg, 30.11–06.12 Pafawag. Nie nadrabiać opuszczonych kilometrów. Rower do pracy wliczać do obciążenia; przy zmęczeniu skracać lub pomijać jednostki."
+    "start": "2026-11-30",
+    "end": "2026-12-06",
+    "title": "Odbudowa regularności · Pafawag warunkowo",
+    "note": "29–32 km maksymalnie według samopoczucia, 4 biegi. Po niedawnym bólu stopy priorytetem jest bezbolesny powrót. Pafawag tylko po bezbolesnym wtorkowym biegu i kolejnej dobie bez objawów; w przeciwnym razie płaskie easy lub odpoczynek. Rotacja Pafawag/próg pozostaje. VO2max 50,3 po dwóch biegach z podejrzanym pomiarem HR; nie zwiększać intensywności dla wskaźnika. Pas Magene dobrze dopasować i zwilżyć elektrody; tempo rozmowy ważniejsze od tętna przy błędnym sygnale. Grafik pracy nieznany; dojazdy rowerem uwzględnić w obciążeniu."
   },
   "days": [
     {
-      "d": "2026-11-23",
-      "title": "Przesunięty long run — spokojnie",
-      "meta": "12–14 km · orientacyjnie 6:00–6:25/km",
-      "tag": "Long",
-      "details": "Przeniesione z niedzieli wybieganie. Tylko jeśli po sobotnim dźwiganiu nie ma bólu pleców, przeciążenia mięśni ani wyraźnego zmęczenia. 5–10 min łagodnej rozgrzewki, potem 12–14 km w tempie rozmowy, bez szybkiej końcówki; zwolnij w razie wzrostu tętna. Jeśli nogi ciężkie po 3–4 km, skróć do 6–8 km. Jeśli rano nadal wyczerpanie — odpoczynek. Nie traktuj biegu jako nadrabiania kilometrów."
-    },
-    {
-      "d": "2026-11-24",
-      "title": "Regeneracja po long run",
+      "d": "2026-11-30",
+      "title": "Regeneracja i kontrola stopy",
       "meta": "Bez biegania",
       "tag": "Rest",
-      "details": "Dzień odpoczynku, opcjonalnie 10–15 min mobilności lub spokojny spacer. Rower do pracy, jeśli będzie, tylko spokojnie i z uwzględnieniem obciążenia."
+      "details": "Sprawdź reakcję stopy po niedzielnych 8,85 km. Spacer tylko bez bólu. Dopasuj pas Magene pod klatką piersiową."
     },
     {
-      "d": "2026-11-25",
-      "title": "Odpoczynek / mobilność",
-      "meta": "Bez biegania · 10–15 min opcjonalnie",
+      "d": "2026-12-01",
+      "title": "Easy — kontrola tętna",
+      "meta": "7 km · 6:00–6:25/km",
+      "tag": "Easy",
+      "details": "Tylko przy bezbolesnym chodzeniu i odbiciu. Płaska trasa, pierwsze 2 km wolniej, tempo rozmowy. Zwilż elektrody i sprawdź połączenie oraz położenie pasa. Przy bólu przerwij; nie nadrabiaj."
+    },
+    {
+      "d": "2026-12-02",
+      "title": "Odpoczynek",
+      "meta": "Mobilność 10–15 min opcjonalnie",
       "tag": "Rest",
-      "details": "Regeneracja przed czwartkowym progiem. Lekka mobilność kostek, bioder, łydek; bez mocnego treningu nóg."
+      "details": "Kontrola stopy następnego dnia po biegu. Bez bolesnych ćwiczeń i mocnego obciążania palucha."
     },
     {
-      "d": "2026-11-26",
-      "title": "Trening progowy — 3×6 min",
-      "meta": "Około 7–8 km · odcinki 5:00–5:10/km",
-      "tag": "Tempo",
-      "details": "2 km spokojnej rozgrzewki, 3×6 min kontrolowanego biegu około 5:00–5:10/km (odczucie mocno, lecz bez ścigania), pomiędzy 3 min truchtu, następnie 1,5–2 km schłodzenia. Jeden akcent tygodnia, ZAMIAST Pafawagu. Jeśli regeneracja słaba lub tętno nietypowo wysokie, zamień na 6–7 km easy albo odpocznij."
+      "d": "2026-12-03",
+      "title": "Pafawag — warunkowo 6×30 s",
+      "meta": "6–7 km · jeden akcent",
+      "tag": "Hills",
+      "details": "Wyłącznie jeśli wtorkowy bieg i następna doba bez bólu oraz pełna świeżość. 2 km rozgrzewki, 6×30 s kontrolowanych podbiegów bez sprintu, powrót marszem lub wolnym truchtem, 2 km schłodzenia. Przy wątpliwościach wybierz 5–6 km płaskiego easy, przy bólu odpocznij. Nie wykonuj podbiegów na śliskiej nawierzchni."
     },
     {
-      "d": "2026-11-27",
+      "d": "2026-12-04",
+      "title": "Bieg regeneracyjny",
+      "meta": "5 km · 6:10–6:35/km",
+      "tag": "Easy",
+      "details": "Bardzo spokojnie, tylko przy świeżych nogach i braku bólu stopy. Przy zmęczeniu lub dojazdach rowerem pomiń."
+    },
+    {
+      "d": "2026-12-05",
       "title": "Odpoczynek",
       "meta": "Bez biegania",
       "tag": "Rest",
-      "details": "Regeneracja po progu, spacer lub delikatna mobilność. Bez dokładania intensywności."
+      "details": "Regeneracja przed wybieganiem. Nie nadrabiaj pominiętych treningów."
     },
     {
-      "d": "2026-11-28",
-      "title": "Bieg easy",
-      "meta": "6 km · orientacyjnie 6:05–6:30/km",
-      "tag": "Easy",
-      "details": "Bieg w tempie rozmowy, bez przebieżek i przyspieszania. Przy ciężkich nogach lub mocnych dojazdach rowerem skróć albo pomiń."
-    },
-    {
-      "d": "2026-11-29",
-      "title": "Spokojny bieg tlenowy",
-      "meta": "7–8 km · orientacyjnie 6:00–6:25/km",
-      "tag": "Easy",
-      "details": "Całość spokojnie, bez drugiego długiego wybiegania w tym tygodniu, ponieważ long run był w poniedziałek. Jeśli sobotni bieg lub rower mocno zmęczyły nogi, wybierz 5–6 km albo odpocznij. W kolejnym tygodniu wracamy do Pafawagu, jeśli regeneracja pozwoli."
+      "d": "2026-12-06",
+      "title": "Long run easy",
+      "meta": "11–13 km · 6:00–6:25/km",
+      "tag": "Long",
+      "details": "Tylko jeśli wcześniejsze biegi i kolejne poranki bez dolegliwości. Płaska trasa, tempo rozmowy, bez szybkiego finiszu. Wybierz 11 km przy niepełnej regeneracji; skróć bardziej w razie zmęczenia, przy bólu zakończ. Przy nawrocie punktowego bólu kości skonsultuj stopę."
     }
   ]
 }

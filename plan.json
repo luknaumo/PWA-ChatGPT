@@ -8,58 +8,58 @@
   "week": {
     "start": "2026-11-30",
     "end": "2026-12-06",
-    "title": "Odbudowa regularności · Pafawag warunkowo",
-    "note": "29–32 km maksymalnie według samopoczucia, 4 biegi. Po niedawnym bólu stopy priorytetem jest bezbolesny powrót. Pafawag tylko po bezbolesnym wtorkowym biegu i kolejnej dobie bez objawów; w przeciwnym razie płaskie easy lub odpoczynek. Rotacja Pafawag/próg pozostaje. VO2max 50,3 po dwóch biegach z podejrzanym pomiarem HR; nie zwiększać intensywności dla wskaźnika. Pas Magene dobrze dopasować i zwilżyć elektrody; tempo rozmowy ważniejsze od tętna przy błędnym sygnale. Grafik grudniowy uwzględniony: I zmiana 1, 4, 5, 6 grudnia; wolne 2 i 3 grudnia; 30 listopada niepotwierdzony; dojazdy rowerem uwzględnić w obciążeniu."
+    "title": "Przerwa zdrowotna · regeneracja",
+    "note": "Tydzień bez zaplanowanych biegów z powodu infekcji i obniżonego HRV. Bez nadrabiania kilometrów. Powrót do biegania po ustąpieniu objawów i odzyskaniu dobrego samopoczucia. Cel Berlin sub 1:40 bez zmian."
   },
   "days": [
     {
       "d": "2026-11-30",
-      "title": "Regeneracja i kontrola stopy",
-      "meta": "Bez biegania · grafik 30.11 niepotwierdzony",
+      "title": "Regeneracja",
+      "meta": "Bez biegania",
       "tag": "Rest",
-      "details": "Sprawdź reakcję stopy po niedzielnych 8,85 km. Spacer tylko bez bólu. Dopasuj pas Magene pod klatką piersiową."
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     },
     {
       "d": "2026-12-01",
-      "title": "Easy — kontrola tętna",
-      "meta": "I zmiana 07:00–15:15 · 7 km · 6:00–6:25/km",
-      "tag": "Easy",
-      "details": "Po pracy. Tylko przy bezbolesnym chodzeniu i odbiciu. Płaska trasa, pierwsze 2 km wolniej, tempo rozmowy. Zwilż elektrody i sprawdź połączenie oraz położenie pasa. Przy bólu przerwij; nie nadrabiaj."
+      "title": "Regeneracja",
+      "meta": "I zmiana 07:00–15:15 · Bez biegania",
+      "tag": "Rest",
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     },
     {
       "d": "2026-12-02",
-      "title": "Odpoczynek",
-      "meta": "Wolne · mobilność 10–15 min opcjonalnie",
+      "title": "Regeneracja",
+      "meta": "Bez biegania",
       "tag": "Rest",
-      "details": "Kontrola stopy następnego dnia po biegu. Bez bolesnych ćwiczeń i mocnego obciążania palucha."
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     },
     {
       "d": "2026-12-03",
-      "title": "Pafawag — warunkowo 6×30 s",
-      "meta": "Wolne · 6–7 km · jeden akcent",
-      "tag": "Hills",
-      "details": "Wyłącznie jeśli wtorkowy bieg i następna doba bez bólu oraz pełna świeżość. 2 km rozgrzewki, 6×30 s kontrolowanych podbiegów bez sprintu, powrót marszem lub wolnym truchtem, 2 km schłodzenia. Przy wątpliwościach wybierz 5–6 km płaskiego easy, przy bólu odpocznij. Nie wykonuj podbiegów na śliskiej nawierzchni."
+      "title": "Regeneracja",
+      "meta": "Bez biegania",
+      "tag": "Rest",
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     },
     {
       "d": "2026-12-04",
-      "title": "Odpoczynek",
-      "meta": "I zmiana 07:00–15:15 · bez biegania",
+      "title": "Regeneracja",
+      "meta": "I zmiana 07:00–15:15 · Bez biegania",
       "tag": "Rest",
-      "details": "Regeneracja po czwartkowych podbiegach. Nie nadrabiaj pominiętych treningów."
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     },
     {
       "d": "2026-12-05",
-      "title": "Bieg regeneracyjny",
-      "meta": "I zmiana 07:00–15:15 · 5 km · 6:10–6:35/km",
-      "tag": "Easy",
-      "details": "Opcjonalnie po pracy. Bardzo spokojnie, tylko przy świeżych nogach i braku bólu stopy. Przy zmęczeniu lub dojazdach rowerem pomiń, aby zachować świeżość na niedzielę."
+      "title": "Regeneracja",
+      "meta": "I zmiana 07:00–15:15 · Bez biegania",
+      "tag": "Rest",
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     },
     {
       "d": "2026-12-06",
-      "title": "Long run easy",
-      "meta": "I zmiana 07:00–15:15 · 11–13 km · 6:00–6:25/km",
-      "tag": "Long",
-      "details": "Po pracy. Tylko jeśli wcześniejsze biegi i kolejne poranki bez dolegliwości. Płaska trasa, tempo rozmowy, bez szybkiego finiszu. Wybierz 11 km przy niepełnej regeneracji; skróć bardziej w razie zmęczenia, przy bólu zakończ. Przy nawrocie punktowego bólu kości skonsultuj stopę."
+      "title": "Regeneracja",
+      "meta": "I zmiana 07:00–15:15 · Bez biegania",
+      "tag": "Rest",
+      "details": "Przerwa zdrowotna. Odpoczynek, ewentualnie spokojny spacer według samopoczucia. Bez obowiązkowych treningów."
     }
   ]
 }

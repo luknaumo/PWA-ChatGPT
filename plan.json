@@ -6,60 +6,60 @@
     "location": "Berlin"
   },
   "week": {
-    "start": "2026-12-07",
-    "end": "2026-12-13",
-    "title": "Powrót po infekcji · odbudowa regularności",
-    "note": "Cel Berlin sub 1:40 bez zmian. 21–24 km, opcjonalnie 25–29 km. Bez akcentów w tym tygodniu; powrót tylko po ustąpieniu objawów infekcji. Przy gorączce, nietypowym osłabieniu, duszności lub bólu w klatce nie trenuj. Pas piersiowy, tempo rozmowy, kontrola reakcji następnego dnia. Nie nadrabiaj kilometrów."
+    "start": "2026-12-14",
+    "end": "2026-12-20",
+    "title": "Powrót do biegania · odbudowa regularności",
+    "note": "Berlin sub 1:40. Plan 18–21 km, warunkowo. Bez nadrabiania i akcentów. Powrót przy dobrym samopoczuciu, bez gorączki i objawów ogólnych. Niedziela tylko po pełnej regeneracji po sobocie."
   },
   "days": [
     {
-      "d": "2026-12-07",
+      "d": "2026-12-14",
       "title": "Regeneracja",
-      "meta": "I zmiana · bez biegania",
+      "meta": "II zmiana 13:15–21:30 · bez biegania",
       "tag": "Rest",
-      "details": "Bez zaplanowanego treningu."
+      "details": "Przerwa zdrowotna."
     },
     {
-      "d": "2026-12-08",
-      "title": "Powrót do biegania",
-      "meta": "Wolne · 4–5 km",
+      "d": "2026-12-15",
+      "title": "Regeneracja",
+      "meta": "Wolne · bez biegania",
+      "tag": "Rest",
+      "details": "Przerwa zdrowotna."
+    },
+    {
+      "d": "2026-12-16",
+      "title": "Regeneracja",
+      "meta": "Wolne · bez biegania",
+      "tag": "Rest",
+      "details": "Przygotowanie do powrotu."
+    },
+    {
+      "d": "2026-12-17",
+      "title": "Easy – powrót do biegania",
+      "meta": "I zmiana 07:00–15:30 · 5–6 km",
       "tag": "Easy",
-      "details": "Tylko przy dobrym samopoczuciu i bez gorączki oraz objawów ogólnych. Tempo 6:20–6:40/km lub wolniej, tętno orientacyjnie 130–145 bpm, swobodna rozmowa. Bez akcentów. Przerwij przy nietypowym zmęczeniu, duszności, bólu lub nasileniu objawów."
+      "details": "Po pracy. Tempo 6:15–6:40/km lub wolniej, pierwsze 2 km bardzo spokojnie. Bez przyspieszeń. Tylko przy dobrym samopoczuciu, bez gorączki i objawów ogólnych. Przerwij przy nietypowym osłabieniu, duszności lub bólu w klatce."
     },
     {
-      "d": "2026-12-09",
-      "title": "Odpoczynek",
-      "meta": "Wolne",
+      "d": "2026-12-18",
+      "title": "Regeneracja",
+      "meta": "I zmiana 07:00–15:15",
       "tag": "Rest",
-      "details": "Kontrola samopoczucia po pierwszym biegu."
+      "details": "Spacer, opcjonalnie 15 minut mobilizacji. Kontrola reakcji po biegu."
     },
     {
-      "d": "2026-12-10",
+      "d": "2026-12-19",
       "title": "Easy",
-      "meta": "II zmiana · 7 km",
+      "meta": "I zmiana 07:00–15:00 · 6–7 km",
       "tag": "Easy",
-      "details": "Przed pracą, 6:00–6:30/km w tempie rozmowy, tylko jeśli wtorkowy bieg dobrze tolerowany."
+      "details": "Po pracy. Tempo 6:00–6:30/km, tylko przy dobrej tolerancji czwartkowego biegu."
     },
     {
-      "d": "2026-12-11",
-      "title": "Odpoczynek",
-      "meta": "II zmiana",
-      "tag": "Rest",
-      "details": "Bez biegania."
-    },
-    {
-      "d": "2026-12-12",
-      "title": "Opcjonalny bieg regeneracyjny",
-      "meta": "II zmiana · 4–5 km",
-      "tag": "Easy",
-      "details": "Przed pracą, bardzo spokojnie 6:10–6:40/km. Pomiń przy zmęczeniu."
-    },
-    {
-      "d": "2026-12-13",
+      "d": "2026-12-20",
       "title": "Spokojne wybieganie",
-      "meta": "Wolne · 10–12 km",
+      "meta": "I zmiana 07:00–15:15 · 7–8 km",
       "tag": "Long",
-      "details": "Tylko przy dobrej tolerancji wcześniejszych biegów i braku objawów. 6:00–6:30/km, bez finiszu. Skróć w razie zmęczenia."
+      "details": "Po pracy. Tempo 6:10–6:35/km. Tylko przy pełnej regeneracji po sobocie; w przeciwnym razie odpoczynek."
     }
   ]
 }

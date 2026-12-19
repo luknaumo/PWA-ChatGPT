@@ -8,8 +8,8 @@
   "week": {
     "start": "2026-12-14",
     "end": "2026-12-20",
-    "title": "Powrót do biegania · odbudowa regularności",
-    "note": "Berlin sub 1:40. Plan 18–21 km, warunkowo. Bez nadrabiania i akcentów. Powrót przy dobrym samopoczuciu, bez gorączki i objawów ogólnych. Niedziela tylko po pełnej regeneracji po sobocie."
+    "title": "Regeneracja · rower i warunkowy powrót",
+    "note": "Bez nadrabiania. 19.12 dwa dojazdy rowerowe 18,07 km, obciążenie 199,8; bez biegu. 20.12 spokojny rower, opcjonalny bieg 3–4 km tylko przy dobrym samopoczuciu i regeneracji, bez objawów infekcji. Studniówka 25.12: planowany symboliczny bieg do 10 km, dystans warunkowy zależnie od zdrowia i wcześniejszych treningów. Berlin sub 1:40."
   },
   "days": [
     {
@@ -35,10 +35,10 @@
     },
     {
       "d": "2026-12-17",
-      "title": "Easy – powrót do biegania",
-      "meta": "I zmiana 07:00–15:30 · 5–6 km",
-      "tag": "Easy",
-      "details": "Po pracy. Tempo 6:15–6:40/km lub wolniej, pierwsze 2 km bardzo spokojnie. Bez przyspieszeń. Tylko przy dobrym samopoczuciu, bez gorączki i objawów ogólnych. Przerwij przy nietypowym osłabieniu, duszności lub bólu w klatce."
+      "title": "Regeneracja",
+      "meta": "I zmiana 07:00–15:30 · bez biegania",
+      "tag": "Rest",
+      "details": "Przerwa zdrowotna."
     },
     {
       "d": "2026-12-18",
@@ -49,17 +49,17 @@
     },
     {
       "d": "2026-12-19",
-      "title": "Easy",
-      "meta": "I zmiana 07:00–15:00 · 6–7 km",
-      "tag": "Easy",
-      "details": "Po pracy. Tempo 6:00–6:30/km, tylko przy dobrej tolerancji czwartkowego biegu."
+      "title": "Dojazdy rowerowe",
+      "meta": "I zmiana 07:00–15:00 · 18,07 km rowerem",
+      "tag": "Rest",
+      "details": "Dwa wykonane dojazdy, łączne obciążenie 199,8. Bez dodatkowego biegu."
     },
     {
       "d": "2026-12-20",
-      "title": "Spokojne wybieganie",
-      "meta": "I zmiana 07:00–15:15 · 7–8 km",
-      "tag": "Long",
-      "details": "Po pracy. Tempo 6:10–6:35/km. Tylko przy pełnej regeneracji po sobocie; w przeciwnym razie odpoczynek."
+      "title": "Rower + opcjonalne easy",
+      "meta": "I zmiana 07:00–15:15 · ok. 18 km rowerem · opcjonalnie 3–4 km biegu",
+      "tag": "Easy",
+      "details": "Dojazdy spokojnie, w tempie rozmowy. Po pracy opcjonalnie 3–4 km w tempie 6:20–6:45/km lub wolniej, tylko przy dobrej regeneracji, lekkich dojazdach i braku objawów infekcji. W przeciwnym razie bez biegu."
     }
   ]
 }

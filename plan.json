@@ -6,60 +6,60 @@
     "location": "Berlin"
   },
   "week": {
-    "start": "2026-12-14",
-    "end": "2026-12-20",
-    "title": "Regeneracja · rower i warunkowy powrót",
-    "note": "Bez nadrabiania. 19.12 dwa dojazdy rowerowe 18,07 km, obciążenie 199,8; bez biegu. 20.12 spokojny rower, opcjonalny bieg 3–4 km tylko przy dobrym samopoczuciu i regeneracji, bez objawów infekcji. Studniówka 25.12: planowany symboliczny bieg do 10 km, dystans warunkowy zależnie od zdrowia i wcześniejszych treningów. Berlin sub 1:40."
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "title": "Studniówka przed Berlinem · powrót do biegania",
+    "note": "25.12 — 100 dni do Półmaratonu Berlińskiego: symboliczne 8–10 km spokojnie, bez ścigania się. Po przerwie biegowej i mocnym gravelu 22.12 31,41 km (Training Effect 4,5) objętość 15–19 km jest orientacyjna, nie obowiązkowa. 23.12 odpoczynek; w razie niewyspania, ciężkich nóg, nawrotu objawów lub dolegliwości kolana skróć/odpuść bieg zamiast nadrabiać dystans. Cel Berlin 04.04.2027, sub 1:40."
   },
   "days": [
     {
-      "d": "2026-12-14",
-      "title": "Regeneracja",
-      "meta": "II zmiana 13:15–21:30 · bez biegania",
+      "d": "2026-12-21",
+      "title": "Regeneracja / spacer",
+      "meta": "Bez biegania · aktywność codzienna",
       "tag": "Rest",
-      "details": "Przerwa zdrowotna."
+      "details": "Po wcześniejszych dojazdach rowerowych bez dodatkowego mocnego treningu. Garmin zarejestrował spacer 2,50 km."
     },
     {
-      "d": "2026-12-15",
-      "title": "Regeneracja",
-      "meta": "Wolne · bez biegania",
-      "tag": "Rest",
-      "details": "Przerwa zdrowotna."
+      "d": "2026-12-22",
+      "title": "Gravel — wykonany trening",
+      "meta": "31,41 km · 1:22:43 · HR śr. 152 · TE 4,5",
+      "tag": "Bike",
+      "details": "Zarejestrowana mocna jazda gravelowa, obciążenie aktywności 217,5; 46 minut w Z4–Z5. Dodatkowo spacer 5,70 km. Uwzględnij to przy regeneracji i studniówce."
     },
     {
-      "d": "2026-12-16",
-      "title": "Regeneracja",
-      "meta": "Wolne · bez biegania",
+      "d": "2026-12-23",
+      "title": "Odpoczynek",
+      "meta": "Bez biegania i intensywnego roweru",
       "tag": "Rest",
-      "details": "Przygotowanie do powrotu."
+      "details": "Zaplanowana przerwa po mocnym gravelu. Priorytet: sen i regeneracja, nie nadrabiaj kilometrażu."
     },
     {
-      "d": "2026-12-17",
-      "title": "Regeneracja",
-      "meta": "I zmiana 07:00–15:30 · bez biegania",
-      "tag": "Rest",
-      "details": "Przerwa zdrowotna."
-    },
-    {
-      "d": "2026-12-18",
-      "title": "Regeneracja",
-      "meta": "I zmiana 07:00–15:15",
-      "tag": "Rest",
-      "details": "Spacer, opcjonalnie 15 minut mobilizacji. Kontrola reakcji po biegu."
-    },
-    {
-      "d": "2026-12-19",
-      "title": "Dojazdy rowerowe",
-      "meta": "I zmiana 07:00–15:00 · 18,07 km rowerem",
-      "tag": "Rest",
-      "details": "Dwa wykonane dojazdy, łączne obciążenie 199,8. Bez dodatkowego biegu."
-    },
-    {
-      "d": "2026-12-20",
-      "title": "Rower + opcjonalne easy",
-      "meta": "I zmiana 07:00–15:15 · ok. 18 km rowerem · opcjonalnie 3–4 km biegu",
+      "d": "2026-12-24",
+      "title": "Rozruch 3–4 km",
+      "meta": "Bardzo spokojnie · Z1–Z2 · tempo rozmowy",
       "tag": "Easy",
-      "details": "Dojazdy spokojnie, w tempie rozmowy. Po pracy opcjonalnie 3–4 km w tempie 6:20–6:45/km lub wolniej, tylko przy dobrej regeneracji, lekkich dojazdach i braku objawów infekcji. W przeciwnym razie bez biegu."
+      "details": "Lekki rozruch przed studniówką, bez akcentów. Biegnij na swobodnym oddechu (orientacyjnie 6:30–7:00/km, ale tętno i samopoczucie ważniejsze). Skróć lub odpuść przy zmęczeniu i słabym śnie."
+    },
+    {
+      "d": "2026-12-25",
+      "title": "Studniówka — 8–10 km",
+      "meta": "100 dni do Berlina · spokojny symboliczny bieg",
+      "tag": "Easy",
+      "details": "Studniówka przed Półmaratonem Berlińskim (04.04.2027). Docelowo symboliczne 10 km w spokojnym tempie rozmowy, orientacyjnie 6:00–6:30/km lub wolniej; nie jest to test formy. Jeśli regeneracja słaba, skróć do 5–7 km lub odpuść. Bez finiszu i odcinków tempowych."
+    },
+    {
+      "d": "2026-12-26",
+      "title": "Odpoczynek",
+      "meta": "Regeneracja po studniówce",
+      "tag": "Rest",
+      "details": "Bez biegania i mocnego roweru. Możliwy luźny spacer i mobilność. Sprawdź reakcję nóg, zwłaszcza kolana."
+    },
+    {
+      "d": "2026-12-27",
+      "title": "Spokojne 4–5 km — warunkowo",
+      "meta": "Z2 · tylko jeśli regeneracja jest dobra",
+      "tag": "Easy",
+      "details": "Krótki bieg tlenowy w tempie rozmowy. Jeśli po 25.12 utrzymuje się zmęczenie, ból kolana, objawy choroby albo słaby sen, zamień na odpoczynek. Nie nadrabiaj opuszczonych kilometrów."
     }
   ]
 }

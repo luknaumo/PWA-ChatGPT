@@ -9,7 +9,7 @@
     "start": "2026-12-21",
     "end": "2026-12-27",
     "title": "Studniówka przed Berlinem · powrót do biegania",
-    "note": "25.12 — 100 dni do Półmaratonu Berlińskiego: symboliczne 8–10 km spokojnie, bez ścigania się. Po przerwie biegowej i mocnym gravelu 22.12 31,41 km (Training Effect 4,5) objętość 15–19 km jest orientacyjna, nie obowiązkowa. 23.12 odpoczynek; w razie niewyspania, ciężkich nóg, nawrotu objawów lub dolegliwości kolana skróć/odpuść bieg zamiast nadrabiać dystans. Cel Berlin 04.04.2027, sub 1:40."
+    "note": "25.12 — 100 dni do Półmaratonu Berlińskiego, odpoczynek. Bieg symboliczny 8–10 km przeniesiony na 26.12; 27.12 regeneracja. Po przerwie biegowej i mocnym gravelu 22.12 31,41 km (Training Effect 4,5) objętość 11–14 km jest orientacyjna, nie obowiązkowa. 23.12 odpoczynek; w razie niewyspania, ciężkich nóg, nawrotu objawów lub dolegliwości kolana skróć/odpuść bieg zamiast nadrabiać dystans. Cel Berlin 04.04.2027, sub 1:40."
   },
   "days": [
     {
@@ -42,24 +42,24 @@
     },
     {
       "d": "2026-12-25",
-      "title": "Studniówka — 8–10 km",
-      "meta": "100 dni do Berlina · spokojny symboliczny bieg",
-      "tag": "Easy",
-      "details": "Studniówka przed Półmaratonem Berlińskim (04.04.2027). Docelowo symboliczne 10 km w spokojnym tempie rozmowy, orientacyjnie 6:00–6:30/km lub wolniej; nie jest to test formy. Jeśli regeneracja słaba, skróć do 5–7 km lub odpuść. Bez finiszu i odcinków tempowych."
+      "title": "Odpoczynek",
+      "meta": "100 dni do Berlina · bez biegania",
+      "tag": "Rest",
+      "details": "Bieg symboliczny przeniesiony na sobotę."
     },
     {
       "d": "2026-12-26",
-      "title": "Odpoczynek",
-      "meta": "Regeneracja po studniówce",
-      "tag": "Rest",
-      "details": "Bez biegania i mocnego roweru. Możliwy luźny spacer i mobilność. Sprawdź reakcję nóg, zwłaszcza kolana."
+      "title": "Studniówka — 8–10 km",
+      "meta": "99 dni do Berlina · przeniesiony bieg studniówkowy",
+      "tag": "Easy",
+      "details": "Przeniesiony o dzień bieg studniówkowy przed Półmaratonem Berlińskim (04.04.2027). Docelowo symboliczne 10 km w spokojnym tempie rozmowy, orientacyjnie 6:00–6:30/km lub wolniej; nie jest to test formy. Jeśli regeneracja słaba, skróć do 5–7 km lub odpuść. Bez finiszu i odcinków tempowych."
     },
     {
       "d": "2026-12-27",
-      "title": "Spokojne 4–5 km — warunkowo",
-      "meta": "Z2 · tylko jeśli regeneracja jest dobra",
-      "tag": "Easy",
-      "details": "Krótki bieg tlenowy w tempie rozmowy. Jeśli po 25.12 utrzymuje się zmęczenie, ból kolana, objawy choroby albo słaby sen, zamień na odpoczynek. Nie nadrabiaj opuszczonych kilometrów."
+      "title": "Regeneracja",
+      "meta": "Bez biegania i intensywnego roweru",
+      "tag": "Rest",
+      "details": "Odpoczynek po biegu studniówkowym. Opcjonalnie spacer i lekka mobilność."
     }
   ]
 }

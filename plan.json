@@ -9,7 +9,7 @@
     "start": "2026-12-21",
     "end": "2026-12-27",
     "title": "Studniówka przed Berlinem · powrót do biegania",
-    "note": "25.12 — 100 dni do Półmaratonu Berlińskiego, odpoczynek. Bieg symboliczny 8–10 km przeniesiony na 26.12; 27.12 warunkowy bieg regeneracyjny 4–5 km. Po przerwie biegowej i mocnym gravelu 22.12 31,41 km (Training Effect 4,5) objętość 15–19 km jest orientacyjna, nie obowiązkowa. 23.12 odpoczynek; w razie niewyspania, ciężkich nóg, nawrotu objawów lub dolegliwości kolana skróć/odpuść bieg zamiast nadrabiać dystans. Cel Berlin 04.04.2027, sub 1:40."
+    "note": "24.12 wykonane 4,03 km. 26.12 odpoczynek. 27.12 symboliczne 10 km warunkowo. Łącznie około 14 km biegania. Od 28.12 priorytet regularności: cztery spokojne biegi, orientacyjnie 20–25 km zależnie od regeneracji. Berlin sub 1:40."
   },
   "days": [
     {
@@ -49,17 +49,17 @@
     },
     {
       "d": "2026-12-26",
-      "title": "Studniówka — 8–10 km",
-      "meta": "99 dni do Berlina · przeniesiony bieg studniówkowy",
-      "tag": "Easy",
-      "details": "Przeniesiony o dzień bieg studniówkowy przed Półmaratonem Berlińskim (04.04.2027). Docelowo symboliczne 10 km w spokojnym tempie rozmowy, orientacyjnie 6:00–6:30/km lub wolniej; nie jest to test formy. Jeśli regeneracja słaba, skróć do 5–7 km lub odpuść. Bez finiszu i odcinków tempowych."
+      "title": "Odpoczynek",
+      "meta": "Bez biegania",
+      "tag": "Rest",
+      "details": "Bieg przeniesiony na niedzielę."
     },
     {
       "d": "2026-12-27",
-      "title": "Bieg regeneracyjny — 4–5 km",
-      "meta": "Bardzo spokojnie · Z1–Z2 · warunkowo",
-      "tag": "Easy",
-      "details": "Po sobotnim biegu studniówkowym. Tempo 6:30–7:00/km lub wolniej, swobodna rozmowa, bez akcentów. Tylko przy dobrej tolerancji sobotniego biegu, bez bólu i objawów infekcji; w przeciwnym razie odpoczynek."
+      "title": "Studniówka — 10 km",
+      "meta": "Spokojne wybieganie · 98 dni do Berlina",
+      "tag": "Long",
+      "details": "Pierwsze 3 km 6:25–6:45/km, następnie 6:10–6:30/km lub wolniej. Tempo rozmowy, bez finiszu. Tylko przy dobrym samopoczuciu i bez objawów ogólnych infekcji; skróć do 8 km lub mniej w razie zmęczenia."
     }
   ]
 }

@@ -6,60 +6,60 @@
     "location": "Berlin"
   },
   "week": {
-    "start": "2026-12-21",
-    "end": "2026-12-27",
-    "title": "Studniówka przed Berlinem · powrót do biegania",
-    "note": "24.12 wykonane 4,03 km. 26.12 odpoczynek. 27.12 symboliczne 10 km warunkowo. Łącznie około 14 km biegania. Od 28.12 priorytet regularności: cztery spokojne biegi, orientacyjnie 20–25 km zależnie od regeneracji. Berlin sub 1:40."
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "title": "Odbudowa systematyczności · cztery spokojne biegi",
+    "note": "Berlin sub 1:40. Docelowo 22–24 km, warunkowo, nie minimum. Ostatni zarejestrowany bieg 24.12: 4,03 km; HRV 28.12: noc 41 ms, średnia 49 ms. Bez akcentów i nadrabiania. Kolejne biegi tylko przy dobrej tolerancji poprzednich, bez objawów ogólnych infekcji. Przy bólu, nietypowym osłabieniu lub duszności przerwij. Urlop do 31.12, grafik styczniowy niepotwierdzony."
   },
   "days": [
     {
-      "d": "2026-12-21",
-      "title": "Regeneracja / spacer",
-      "meta": "Bez biegania · aktywność codzienna",
-      "tag": "Rest",
-      "details": "Po wcześniejszych dojazdach rowerowych bez dodatkowego mocnego treningu. Garmin zarejestrował spacer 2,50 km."
-    },
-    {
-      "d": "2026-12-22",
-      "title": "Gravel — wykonany trening",
-      "meta": "31,41 km · 1:22:43 · HR śr. 152 · TE 4,5",
-      "tag": "Bike",
-      "details": "Zarejestrowana mocna jazda gravelowa, obciążenie aktywności 217,5; 46 minut w Z4–Z5. Dodatkowo spacer 5,70 km. Uwzględnij to przy regeneracji i studniówce."
-    },
-    {
-      "d": "2026-12-23",
+      "d": "2026-12-28",
       "title": "Odpoczynek",
-      "meta": "Bez biegania i intensywnego roweru",
+      "meta": "Urlop · brak czasu na bieg",
       "tag": "Rest",
-      "details": "Zaplanowana przerwa po mocnym gravelu. Priorytet: sen i regeneracja, nie nadrabiaj kilometrażu."
+      "details": "Bez nadrabiania."
     },
     {
-      "d": "2026-12-24",
-      "title": "Rozruch 3–4 km",
-      "meta": "Bardzo spokojnie · Z1–Z2 · tempo rozmowy",
+      "d": "2026-12-29",
+      "title": "Easy",
+      "meta": "Urlop · 5 km",
       "tag": "Easy",
-      "details": "Lekki rozruch przed studniówką, bez akcentów. Biegnij na swobodnym oddechu (orientacyjnie 6:30–7:00/km, ale tętno i samopoczucie ważniejsze). Skróć lub odpuść przy zmęczeniu i słabym śnie."
+      "details": "6:15–6:40/km lub wolniej, tempo rozmowy. Tylko przy dobrym samopoczuciu i bez objawów ogólnych infekcji."
     },
     {
-      "d": "2026-12-25",
+      "d": "2026-12-30",
       "title": "Odpoczynek",
-      "meta": "100 dni do Berlina · bez biegania",
+      "meta": "Urlop",
       "tag": "Rest",
-      "details": "Bieg symboliczny przeniesiony na sobotę."
+      "details": "Kontrola reakcji po biegu."
     },
     {
-      "d": "2026-12-26",
+      "d": "2026-12-31",
+      "title": "Easy",
+      "meta": "Urlop · 6 km",
+      "tag": "Easy",
+      "details": "6:10–6:35/km lub wolniej. Tylko po dobrej tolerancji wtorku."
+    },
+    {
+      "d": "2027-01-01",
       "title": "Odpoczynek",
       "meta": "Bez biegania",
       "tag": "Rest",
-      "details": "Bieg przeniesiony na niedzielę."
+      "details": "Regeneracja."
     },
     {
-      "d": "2026-12-27",
-      "title": "Studniówka — 10 km",
-      "meta": "Spokojne wybieganie · 98 dni do Berlina",
+      "d": "2027-01-02",
+      "title": "Bieg regeneracyjny",
+      "meta": "4 km · Z1–Z2",
+      "tag": "Easy",
+      "details": "6:30–7:00/km lub wolniej. Skróć lub pomiń przy zmęczeniu."
+    },
+    {
+      "d": "2027-01-03",
+      "title": "Spokojne wybieganie",
+      "meta": "7–9 km · warunkowo",
       "tag": "Long",
-      "details": "Pierwsze 3 km 6:25–6:45/km, następnie 6:10–6:30/km lub wolniej. Tempo rozmowy, bez finiszu. Tylko przy dobrym samopoczuciu i bez objawów ogólnych infekcji; skróć do 8 km lub mniej w razie zmęczenia."
+      "details": "6:10–6:40/km lub wolniej. Tylko po dobrej tolerancji wcześniejszych biegów i regeneracji po sobocie. Skróć lub pomiń przy zmęczeniu. Bez finiszu."
     }
   ]
 }
